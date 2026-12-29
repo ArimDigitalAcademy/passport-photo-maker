@@ -1,31 +1,33 @@
-Privacy Policy for ARIM Passport Photo Maker
+Privacy Policy for ARIM AI PHOTO EDITOR
 Last updated: December 2026
 
-ARIM Passport Photo Maker ("the Application") is designed with privacy first. We believe your personal photos and biometric information belong solely to you.
+1. Overview
+ARIM AI PHOTO EDITOR ("we", "our", or "the app"), published by ARIM DIGITAL ACADEMY, respects your privacy. This application is designed as an offline-first desktop image editing tool.
 
-1. Information Handling & Local Processing
-- All photo loading, AI background matting, facial landmark analysis, cropping, and print sheet rendering occur strictly on your local Windows computer.
-- The Application does not collect, record, upload, or share your photos, facial biometric data, or identity documents with any external server, cloud platform, or third party.
-- No user account or login is required to use the Application.
+2. Image & Personal Data Processing
+- All image editing, AI background removal, AI face retouching (lips color, clear eyes, and teeth whitening), and photo adjustments are performed 100% locally on your personal device.
+- On-Device Facial Landmark Processing: When using Face Retouch, facial landmarks are calculated temporarily in local memory solely to apply your selected visual edits and are discarded immediately when the photo is closed or reset. The app does not perform facial recognition, does not identify individuals, and never stores, collects, or shares biometric or facial data.
+- We do not upload, transmit, store, or process your photos, facial data, or files on any remote servers or cloud services.
+- Your personal photos never leave your computer.
+- Automatic EXIF Metadata Stripping: When exporting ID photos, the app strips embedded EXIF camera and location metadata to protect your privacy on external portals.
 
-2. Limited Network Usage
-Core photo editing and exporting operate locally on your machine. The Application only makes two limited, non-personal HTTPS network connections when internet access is available:
-- Daily Quota Time Verification: To accurately manage daily free-sheet quota resets, the Application makes an anonymous, non-tracking HTTPS header request (to Microsoft or Google edge servers) solely to read standard world server time. No photos, account information, or user tracking data are sent during this check.
-- Anonymous Crash Diagnostics (Sentry): To identify and fix unexpected crashes across different Windows hardware configurations, the Application uses the Sentry .NET SDK (operated by Functional Software, Inc. d/b/a Sentry).
-  - What is collected: Technical crash diagnostics only, including error stack traces, application version, Windows OS build version, and CPU feature compatibility (such as AVX2 support).
-  - What is never collected: Default personally identifiable information (PII) collection is explicitly disabled. Your photos, facial data, Windows username, and personal files are never attached or transmitted.
-  - Offline caching: If a crash occurs while your PC is offline, the anonymous diagnostic report is cached locally on your device and uploaded silently over encrypted HTTPS the next time an internet connection is available.
-  - You can review Sentry's Privacy Policy at: https://sentry.io/privacy/
+3. Data Collection & Anonymous Crash Diagnostics
+- ARIM AI PHOTO EDITOR does not collect, harvest, track, or share any personally identifiable information, user profiles, browsing history, or marketing analytics.
+- Anonymous Crash Reporting: To diagnose bugs and improve app stability, the app uses Sentry solely to automatically send anonymous technical crash reports if an unexpected software error occurs. These reports contain only technical diagnostic details (such as error type, program stack trace, app version, Windows OS version, and memory status) and NEVER include your photos, file names, file contents, or personal details.
+- Offline Operation: If your device is offline when an error occurs, the diagnostic log is stored locally in the app cache and sent silently in the background the next time an internet connection is available.
 
-3. Local Storage & Temporary Files
-- Processed photos are only saved to your computer when you explicitly click "Save" and select a destination folder.
-- Temporary print files created during printing are automatically purged when the Application starts.
-- Minimal local application data (such as daily free-sheet quota state, local crash logs, and offline crash diagnostic cache) is stored strictly on your device to maintain app functionality and stability.
-- Closing the Application clears active image processing memory buffers immediately.
+4. Licensing, In-App Purchases & Local Storage
+- In-App Purchases (Pro Add-on): Optional upgrades (ARIM AI Photo Editor Pro) are processed securely through the Microsoft Store. We do not collect, see, or store your payment card, billing, or Microsoft account details.
+- Local Quota & License Storage: To track the 5 free daily outputs and cache your verified Pro license for offline use, the app stores a small, encrypted license state locally on your device (including local app storage and Windows Credential Manager). This local license state never leaves your computer and is never transmitted to us.
+- Anonymous Time Verification: When an internet connection is available, the app may perform a lightweight anonymous HTTPS header check to verify the current date and time for accurate daily quota resets. No personal or device-identifying information is submitted during this check.
 
-4. Payments & Account Data
-- All purchases (such as the Lifetime Pro license) are processed directly by Microsoft through the native Microsoft Store billing API.
-- We do not access, process, or store your credit card numbers, billing addresses, or payment credentials.
+5. Local Device & Account Information
+- The app may read your local Windows username solely to personalize the in-app experience (such as interface greetings), set default local save directories, or bind encrypted local license files to your device.
+- This information is handled exclusively on your personal device and is NEVER transmitted over the internet or collected by us.
 
-5. Contact
-If you have any questions about this Privacy Policy, you may contact the developer via the official Microsoft Store support link. or on - arimacademy@gmail.com
+6. Third-Party Services
+- The app does not integrate with any third-party advertising networks or behavioral tracking services.
+- The app uses Microsoft Store services for optional Pro add-on licensing and Sentry (Functional Software, Inc.) strictly for anonymous crash diagnostics as described above.
+
+7. Contact
+If you have questions regarding this privacy policy, you can contact us at: arimacademy@gmail.com
